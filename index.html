@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="74ThgbTZZeTvyRC6IUwpPWBux9E5I5pZS0H5hYXJ0YM" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HENA ROSE | حنّا روز لتنسيق المناسبات الفاخرة</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-burgundy: #5A0F18;
+
+            --bg-beige: #F8F2EB;
+            --gold: #D8A23B;
+            --white: #ffffff;
+            --text-dark: #222222;
+            --whatsapp-green: #00b050;
+            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-beige);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* تخصيص شريط التمرير Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-beige);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-burgundy);
+            border-radius: 10px;
+        }
+
+        /* الهيدر والـ Navbar المطور الثابت */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(248, 242, 235, 0.85);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(90, 15, 24, 0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1.5px solid var(--gold);
+        }
+
+        .logo-text {
+            font-family: 'Amiri', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-burgundy);
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 15px;
+            font-weight: 600;
+            position: relative;
+            padding: 5px 0;
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--gold);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-burgundy);
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 24px;
+            color: var(--primary-burgundy);
+            cursor: pointer;
+        }
+
+        /* واجهة الـ Hero الرائعة */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(45, 6, 11, 0.45), rgba(90, 15, 24, 0.7)), url('images/hero-bg.jpg') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+            margin-bottom: 40px;
+        }
+
+        .hero h2 {
+            font-family: 'Amiri', serif;
+            font-size: 52px;
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin-bottom: 35px;
+            font-weight: 300;
+            opacity: 0.95;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+
+        /* الأزرار العامة الفاخرة */
+        .btn {
+            padding: 13px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            color: #000000;
+            box-shadow: 0 4px 15px rgba(216, 162, 59, 0.25);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(216, 162, 59, 0.45);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-burgundy);
+            transform: translateY(-3px);
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 20px;
+        }
+
+        /* العناوين والأقسام المشتركة */
+        section {
+            padding: 100px 8%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-subtitle {
+            font-family: 'Amiri', serif;
+            color: var(--gold);
+            font-size: 20px;
+            font-style: italic;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .section-main-title {
+            font-size: 34px;
+            color: var(--primary-burgundy);
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 12px;
+        }
+
+        .section-main-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 2px;
+            background-color: var(--gold);
+        }
+
+        /* خدمات الاستوديو */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(90,15,24,0.02);
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(90,15,24,0.02);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(90,15,24,0.06);
+        }
+
+        .service-icon-box {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(90,15,24,0.05);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 25px;
+            color: var(--primary-burgundy);
+            font-size: 26px;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover .service-icon-box {
+            background-color: var(--primary-burgundy);
+            color: var(--white);
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            color: var(--primary-burgundy);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .service-card p {
+            font-size: 14.5px;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* شبكة عرض الباقات والثيمات المتطورة */
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+        }
+
+        .package-card {
+            background: var(--white);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(90,15,24,0.03);
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(90,15,24,0.02);
+        }
+
+        .package-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(90,15,24,0.08);
+        }
+
+        .package-img-wrapper {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .package-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .package-card:hover .package-img-wrapper img {
+            transform: scale(1.06);
+        }
+
+        .package-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(90, 15, 24, 0.9);
+            color: var(--white);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            backdrop-filter: blur(5px);
+        }
+
+        .package-content {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .package-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .package-header h3 {
+            font-size: 21px;
+            color: var(--primary-burgundy);
+            font-weight: 700;
+        }
+
+        .package-price {
+            color: var(--gold);
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .package-desc {
+            font-size: 14.5px;
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+
+        .btn-view-details {
+            width: 100%;
+            justify-content: center;
+            background: #faf6f0;
+            color: var(--primary-burgundy);
+            border: 1px solid rgba(90, 15, 24, 0.1);
+        }
+
+        .btn-view-details:hover {
+            background: var(--primary-burgundy);
+            color: var(--white);
+        }
+
+        /* قسم تصميم الأسماء الحصري */
+        .names-design-container {
+            background: linear-gradient(135deg, #2d060b, #5a0f18);
+            border-radius: 30px;
+            padding: 60px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--white);
+            box-shadow: 0 15px 40px rgba(90,15,24,0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .names-design-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -30%;
+            width: 600px;
+            height: 600px;
+            background: rgba(216, 162, 59, 0.03);
+            border-radius: 50%;
+        }
+
+        .names-text-side {
+            max-width: 60%;
+            z-index: 2;
+        }
+
+        .names-text-side h2 {
+            font-family: 'Amiri', serif;
+            font-size: 38px;
+            margin-bottom: 15px;
+            color: var(--gold);
+        }
+
+        .names-text-side p {
+            font-size: 16px;
+            opacity: 0.9;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .names-showcase-side {
+            z-index: 2;
+        }
+
+        .circle-preview-box {
+            width: 180px;
+            height: 180px;
+            border: 2px dashed var(--gold);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            animation: rotateDashed 25s linear infinite;
+            background: rgba(255,255,255,0.02);
+        }
+
+        .circle-inner-content {
+            animation: stopRotation 25s linear infinite;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .circle-inner-content i {
+            font-size: 35px;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .circle-inner-content span {
+            font-family: 'Amiri', serif;
+            font-size: 22px;
+            display: block;
+        }
+
+        @keyframes rotateDashed {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes stopRotation {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(-360deg); }
+        }
+
+        /* معرض الأعمال العام الفاخر الفردي */
+        .gallery-masonry {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 320px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(transparent, rgba(90, 15, 24, 0.85));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .view-icon-circle {
+            width: 50px;
+            height: 50px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000;
+            font-size: 18px;
+            transform: translateY(15px);
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover .view-icon-circle {
+            transform: translateY(0);
+        }
+
+        /* آراء وتوصيات العميلات */
+        .testimonials-slider-section {
+            background-color: #faf6f0;
+            position: relative;
+        }
+
+        .testimonial-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            min-height: 220px;
+        }
+
+        .testimonial-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            opacity: 0;
+            transform: translateY(15px);
+            transition: all 0.5s ease;
+            display: none;
+        }
+
+        .testimonial-slide.active {
+            position: relative;
+            opacity: 1;
+            transform: translateY(0);
+            display: block;
+        }
+
+        .quote-icon {
+            font-size: 35px;
+            color: rgba(90, 15, 24, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .testimonial-text {
+            font-size: 16.5px;
+            line-height: 1.9;
+            color: #444;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .client-name {
+            font-weight: 700;
+            color: var(--primary-burgundy);
+            font-size: 15px;
+        }
+
+        .slider-dots-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 40px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #d4c8be;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .dot.active {
+            background: var(--primary-burgundy);
+            width: 24px;
+            border-radius: 10px;
+        }
+
+        /* الفوتر المتناسق الأنيق */
+        footer {
+            background-color: #1a0306;
+            color: rgba(255,255,255,0.8);
+            padding: 60px 8% 20px;
+            border-top: 1.5px solid var(--gold);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            max-width: 1400px;
+            margin: 0 auto 40px;
+        }
+
+        .footer-brand .footer-logo {
+            font-family: 'Amiri', serif;
+            font-size: 30px;
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .footer-brand .footer-subtitle {
+            font-size: 13px;
+            color: #bfa38a;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        .footer-brand .footer-desc {
+            font-size: 13.5px;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .footer-info-block .block-title {
+            font-size: 16px;
+            color: var(--white);
+            margin-bottom: 20px;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 8px;
+        }
+
+        .footer-info-block .block-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 30px;
+            height: 1.5px;
+            background-color: var(--gold);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+            margin-bottom: 15px;
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        a.info-item:hover {
+            color: var(--gold);
+        }
+
+        .info-item i {
+            color: var(--gold);
+            font-size: 16px;
+        }
+
+        .copyright {
+            text-align: center;
+            font-size: 12.5px;
+            color: rgba(255,255,255,0.4);
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 20px;
+        }
+
+        /* زر الواتساب العائم الخرافي */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--whatsapp-green);
+            color: var(--white);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            box-shadow: 0 4px 15px rgba(0, 176, 80, 0.4);
+            z-index: 999;
+            transition: var(--transition-smooth);
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(10deg);
+        }
+
+        /* شاشة تكبير معرض الأعمال (Lightbox) المعززة */
+        .general-lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 2, 4, 0.95);
+            z-index: 3000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .general-lightbox img {
+            max-width: 88%;
+            max-height: 82vh;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+            animation: zoomEffect 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes zoomEffect {
+            from { transform: scale(0.92); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .lightbox-close-btn {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            color: var(--white);
+            font-size: 32px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .lightbox-close-btn:hover {
+            color: var(--gold);
+            transform: scale(1.1);
+        }
+
+        /* استعلامات الإعلام للتجاوب المتكامل (Responsive Media Queries) */
+        @media (max-width: 992px) {
+            .navbar { padding: 15px 5%; }
+            .names-design-container {
+                flex-direction: column;
+                padding: 45px 30px;
+                text-align: center;
+                gap: 35px;
+            }
+            .names-text-side { max-width: 100%; }
+            .hero h2 { font-size: 40px; }
+            section { padding: 80px 5%; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--bg-beige);
+                padding: 30px;
+                box-shadow: 0 15px 30px rgba(90,15,24,0.08);
+                gap: 20px;
+                text-align: center;
+                border-bottom: 1px solid rgba(90, 15, 24, 0.05);
+            }
+            .nav-links.mobile-active {
+                display: flex;
+            }
+            .menu-toggle {
+                display: block;
+            }
+            .hero h2 { font-size: 32px; }
+            .hero p { font-size: 15px; }
+            .hero-actions { flex-direction: column; width: 100%; max-width: 300px; gap: 12px; }
+            .btn { width: 100%; justify-content: center; }
+            .section-main-title { font-size: 26px; }
+        }
+       /* حاوية الأزرار لضمان ظهورهم بجانب بعضهم على نفس السطر */
+.social-banner-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px; /* المسافة بين الزرين */
+    padding: 10px 0;
+    margin-top: 95px; /* مسافة أمان أسفل الـ Navbar الثابت */
+    margin-bottom: -25px; /* تقريب الأزرار من قسم الـ Hero */
+    z-index: 99;
+    position: relative;
+}
+
+/* التصميم الأساسي الموحد للأزرار الصغيرة */
+.social-mini-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12.5px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* التدرج اللوني الخاص بالانستغرام */
+.insta-color {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    box-shadow: 0 4px 10px rgba(220, 39, 67, 0.15);
+}
+
+/* اللون الرسمي الخاص بالفيسبوك */
+.fb-color {
+    background-color: #1877F2;
+    box-shadow: 0 4px 10px rgba(24, 119, 242, 0.15);
+}
+
+/* تأثير الحركة اللطيف عند التمرير أو اللمس */
+.social-mini-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+.insta-color:hover {
+    box-shadow: 0 6px 15px rgba(220, 39, 67, 0.35);
+}
+.fb-color:hover {
+    box-shadow: 0 6px 15px rgba(24, 119, 242, 0.35);
+}
+
+.social-mini-btn i {
+    font-size: 14px;
+}
+
+/* التوافق الكامل مع الهواتف والشاشات الصغيرة جداً */
+@media (max-width: 768px) {
+    .social-banner-container {
+        margin-top: 85px;
+        gap: 8px; /* تقليل المسافة قليلاً على الموبايل لتوفير مساحة */
+    }
+    .social-mini-btn {
+        font-size: 11.5px;
+        padding: 5px 12px;
+    }
+    .social-mini-btn i {
+        font-size: 13px;
+    }
+}
+/* حاوية الشبكة الفاخرة للصور */
+.images-3d-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(12px, 2vw, 20px);
+    perspective: 1000px; /* ليعطي عمقاً وحركة 3D حقيقية عند التفاعل */
+}
+
+/* صندوق الصورة الفردي */
+.grid-image-box {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 15px 35px rgba(184, 82, 113, 0.12);
+    transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* الصورة الرئيسية تأخذ الطول الكامل للشبكة لتعطي توازناً بصرياً فخماً */
+.main-img {
+    grid-row: span 2;
+    height: clamp(340px, 45vh, 460px);
+}
+
+/* الصور الفرعية الجانبية */
+.sub-img {
+    height: clamp(160px, 21vh, 220px);
+}
+
+/* التحكم بالصورة داخل الصندوق لضمان ثبات الأبعاد */
+.grid-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* طبقة الظل الفاخرة والنص عند تمرير الماوس */
+.img-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(134, 43, 70, 0.85) 0%, rgba(184, 82, 113, 0.4) 60%, rgba(0,0,0,0) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+}
+
+.img-overlay i {
+    color: #D4AF37; /* لون ذهبي للأيقونات */
+    font-size: 20px;
+}
+
+.img-overlay span {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'Cairo', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+/* حركة التفاعل الفخمة (3D Hover Effect) */
+.grid-image-box:hover {
+    transform: translateY(-10px) rotateX(4deg) rotateY(-2deg);
+    box-shadow: 0 25px 50px rgba(134, 43, 70, 0.22);
+    border-color: rgba(212, 175, 55, 0.5); /* حواف تلمع بالذهبي عند الحركة */
+}
+
+/* تقريب الصورة ببطء عند التمرير */
+.grid-image-box:hover img {
+    transform: scale(1.08);
+}
+
+/* إظهار النص والظل بسلاسة */
+.grid-image-box:hover .img-overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ملاءمة الشاشات الصغيرة والهواتف */
+@media (max-width: 768px) {
+    .images-3d-grid {
+        gap: 12px;
+    }
+    .main-img {
+        height: 280px;
+    }
+    .sub-img {
+        height: 134px;
+    }
+    .img-overlay span {
+        font-size: 12px;
+    }
+}
+/* كود مخصص لإصلاح مظهر باقاتنا الحصرية على الهواتف والأجهزة الصغيرة */
+@media (max-width: 768px) {
+    
+    /* 1. جعل الحاوية الرئيسية للباقات تترتب عمودياً بدلاً من أفقياً */
+    .packages-container, 
+    .cards-wrapper,
+    .packages-grid { 
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+        padding: 10px !important;
+        margin: 0 auto !important;
+    }
+
+    /* 2. ضبط حجم كرت الباقة الواحدة ليتناسب مع عرض شاشة الهاتف */
+    .package-card, 
+    .card,
+    .box { 
+        width: 90% !important; /* يأخذ أغلب عرض شاشة الهاتف مع ترك مسافة جمالية */
+        max-width: 380px !important;
+        margin-bottom: 20px !important; /* مسافة بين كل باقة وباقة */
+        display: block !important; /* ضمان عدم اختفاء الكرت */
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    /* 3. تصغير حجم الخطوط الكبيرة لتناسب الشاشات الصغيرة ولا تخرج عن الكرت */
+    .package-card h3, 
+    .package-title {
+        font-size: 1.4rem !important;
+    }
+
+    .package-price {
+        font-size: 1.2rem !important;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo-area">
+            <img src="images/logo.jpg" alt="HENA ROSE Logo" class="logo-img" onerror="this.src='https://via.placeholder.com/150'">
+            <span class="logo-text">HENA ROSE</span>
+        </a>
+        <ul class="nav-links" id="menuLinks">
+            <li><a href="#" class="active" onclick="toggleMenu()">الرئيسية</a></li>
+            <li><a href="#services" onclick="toggleMenu()">خدماتنا</a></li>
+            <li><a href="#packages" onclick="toggleMenu()">الباقات والثيمات</a></li>
+            <li><a href="#gallery" onclick="toggleMenu()">معرض أعمالنا</a></li>
+            <li><a href="#testimonials" onclick="toggleMenu()">آراء العميلات</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()"><i class="fa-solid fa-bars-staggered"></i></div>
+    </nav>
+
+    <header class="hero">
+        <h2 data-aos="fade-up" data-aos-duration="1000">أناقة المناسبات الفاخرة تبدأ من هنا</h2>
+        <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">نصنع من تفاصيل ليلتكم السعيدة لوحات تراثية وعصرية خالدة، متخصصون بتأجير وتنسيق أرقى ثيمات الحناء ومناسبات التخرج والخطوبة.</p>
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1000">
+            <a href="#packages" class="btn btn-gold">استكشف باقاتنا الفخمة</a>
+            <a href="https://wa.me/962781353847" target="_blank" class="btn btn-outline">تواصل مباشر</a>
+        </div>
+
+        <div class="social-banner-container">
+    <!-- زر انستغرام -->
+    <a href="https://instagram.com/hena__rose" target="_blank" class="social-mini-btn insta-color">
+        <i class="fa-brands fa-instagram"></i>
+        <span>انستغرام</span>
+    </a>
+    
+    <!-- زر فيسبوك المربوط برابط صفحتكم -->
+    <a href="https://www.facebook.com/share/18vi92GYmc/" target="_blank" class="social-mini-btn fb-color">
+        <i class="fa-brands fa-facebook-f"></i>
+        <span>فيسبوك</span>
+    </a>
+</div>
+
+    </header>
+
+    
+
+    <section id="services">
+    <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">لمساتنا الاستثنائية</span>
+        <h2 class="section-main-title">ما نقدمه من خدمات متكاملة</h2>
+    </div>
+    
+    <div class="services-grid">
+        <!-- الخدمة 1: ليلة الحناء -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>تنسيق ليلة الحناء</h3>
+            <p>كوشات متكاملة تجمع بين الهوية التراثية الأصيلة وبهاء العصر، مع أرقى الإكسسوارات الفاخرة المضاءة.</p>
+        </div>
+
+        <!-- الخدمة 2: توديع العزوبية (جديد) -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-icon-box"><i class="fa-solid fa-glass-cheers"></i></div>
+            <h3>تنسيق ثيم توديع العزوبية</h3>
+            <p>أجواء احتفالية عصرية ومبهجة مصممة خصيصاً لتوثيق اللحظات الأخيرة قبل دخول القفص الذهبي، مع زوايا تصوير مبتكرة.</p>
+        </div>
+
+        <!-- الخدمة 3: تجهيز جهاز العروس -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-icon-box"><i class="fa-solid fa-gem"></i></div>
+            <h3>تجهيز جهاز العروس</h3>
+            <p>تنسيقات ملكية وصناديق فاخرة لعرض وترتيب حقائب وجهاز العروس بأسلوب مبهج ومنظم للغاية.</p>
+        </div>
+
+        <!-- الخدمة 4: تصميم الأسماء والعبارات (جديد) -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-icon-box"><i class="fa-solid fa-heart-signature"></i></div>
+            <h3>تصميم أسماء العروسين والعبارات</h3>
+            <p>مخطوطات وتصاميم مخصصة لأسماء العرسان وأجمل عبارات الترحيب على الأكريليك، الستاندات، والإضاءات الجانبية الفاخرة.</p>
+        </div>
+
+        <!-- الخدمة 5: الدعوات الإلكترونية (جديد) -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-icon-box"><i class="fa-solid fa-film"></i></div>
+            <h3>تصميم الفيديوهات والدعوات الإلكترونية</h3>
+            <p>صياغة دعوات زفاف رقمية، بطاقات مبتكرة، وفيديوهات تشويقية فاخرة وبمؤثرات بصرية وصوتية تأسر قلوب ضيوفكم.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="packages">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-subtitle">ثيمات حصرية</span>
+            <h2 class="section-main-title">تصفح باقاتنا وتفاصيلها الفاخرة</h2>
+        </div>
+        <div class="packages-grid" id="packagesContainer">
+            </div>
+    </section>
+
+    <section>
+    <div class="names-design-container" data-aos="zoom-in" data-aos-duration="1000">
+        <!-- الجانب النصي -->
+        <div class="names-text-side">
+            <h2>خدمة تصميم أسماء وهويات المناسبات</h2>
+            <p>أضيفي طابعاً شخصياً ملكياً فريداً لليلتك السعيدة، نقوم بتصميم أسماء العرسان وهويات التخرج على الستاندات، الأكريليك، والإضاءات الجانبية بدقة متناهية لتنسجم مع الثيم المختار.</p>
+            <a href="https://wa.me/962781353847?text=مرحبا متجر حنا روز، أود الاستفسار عن خدمة تصميم الأسماء الخاصة بالمناسبات" target="_blank" class="btn btn-gold">اطلب تصميمك الخاص الآن</a>
+        </div>
+        
+        <!-- الجانب البصري (معرض الصور المطور) - تم تعديل مسارات الصور هنا -->
+        <div class="names-showcase-side">
+            <div class="images-3d-grid">
+                <!-- الصورة الأولى: ستاندات أو أكريليك كبير (الصورة الرئيسية الكبيرة) -->
+                <div class="grid-image-box main-img">
+                    <!-- اسم الصورة المقترح: acrylic-main.jpg -->
+                    <img src="images/acrylic-main.jpg" alt="تصميم أسماء أكريليك ملكي">
+                    <div class="img-overlay"><span>تصاميم أكريليك</span></div>
+                </div>
+                
+                <!-- الصورة الثانية: إضاءة جانبية أو تفاصيل صغيرة -->
+                <div class="grid-image-box sub-img-1">
+                    <!-- اسم الصورة المقترح: stand-detail.jpg -->
+                    <img src="images/stand-detail.jpg" alt="هويات مناسبات فاخرة وتنسيقات">
+                    <div class="img-overlay"><span>ستاندات وتنسيقات</span></div>
+                </div>
+                
+                <!-- الصورة الثالثة: تفاصيل أسماء العرسان أو إضاءة -->
+                <div class="grid-image-box sub-img-2">
+                    <!-- اسم الصورة المقترح: light-custom.jpg -->
+                    <img src="images/light-custom.jpg" alt="إضاءات هويات المناسبات مخصصة">
+                    <div class="img-overlay"><span>إضاءات مخصصة</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="gallery">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-subtitle">ألبوم التميز</span>
+            <h2 class="section-main-title">لقطات حية من أعمالنا في الميدان</h2>
+        </div>
+        <div class="gallery-masonry">
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="100" onclick="openLightbox('images/gallery/pic1.jpg')">
+                <img src="images/pic1.jpg" alt="عمل استوديو 1" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="200" onclick="openLightbox('images/gallery/pic2.jpg')">
+                <img src="images/pic2.jpg" alt="عمل استوديو 2" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic3.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic4.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic5.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic6.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic77.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic8.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic9.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic10.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic11.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic12.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox('images/gallery/pic3.jpg')">
+                <img src="images/pic13.jpg" alt="عمل استوديو 3" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="400" onclick="openLightbox('images/gallery/pic4.jpg')">
+                <img src="images/pic7.jpg" alt="عمل استوديو 4" onerror="this.src='https://via.placeholder.com/400x500'">
+                <div class="gallery-overlay"><div class="view-icon-circle"><i class="fa-solid fa-expand"></i></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-slider-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-subtitle">ثقة نعتز بها</span>
+            <h2 class="section-main-title">ماذا قالوا عن لمسات حنا روز؟</h2>
+        </div>
+        <div class="testimonial-container">
+            <div class="testimonial-slide active">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <p class="testimonial-text">"تعامل راقٍ جداً والشغل بالواقع طلع أحلى بمليون مرة من الصور! الكوشة كانت فخمة والتفاصيل الهندسية والإضاءة أبهرت كل الحضور في الحنة، شكراً حنا روز."</p>
+                <div class="client-name">- أميرة أحمد (عروس متألقة)</div>
+            </div>
+            <div class="testimonial-container">
+            <div class="testimonial-slide active">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <p class="testimonial-text">"شكرا شكرا شكرا على كل اشي كان كل اشي بجنن و زي ما بدي."</p>
+                <div class="client-name">- أميرة (ثيم توديع العزوبية)</div>
+            </div>
+            <div class="testimonial-container">
+            <div class="testimonial-slide active">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <p class="testimonial-text">"يسلم ايديكم كلشي متل ما بدي بسطللللل الثيم عنجد فخم يعطيكم ألف عافية بجنن."</p>
+                <div class="client-name">- أمامة (باقة الحنة الفخمة)</div>
+            </div>
+            <div class="testimonial-container">
+            <div class="testimonial-slide active">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <p class="testimonial-text">"كلشي كان بجنن و زي ما بدي الكل سأل من وين و أعطيتهم أسم صفحتكم."</p>
+                <div class="client-name">- نبأ (باقة توديع العزوبية)</div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                <p class="testimonial-text">"تنسيق جهاز العروس وترتيب الشنط كان يجنن وبيرفع الرأس قدام الناس، كل شيء كان منسق ومحطوط بلمسة فنية مبهجة، بنصح كل عريسة فيه بدون تردد."</p>
+                <div class="client-name">- رانيا يوسف (جهاز العروس )</div>
+            </div>
+        </div>
+        <div class="slider-dots-wrapper" id="sliderDots"></div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">HENA ROSE</div>
+                <div class="footer-subtitle">حنّا روز</div>
+                <p class="footer-desc">تأجير وتنسيق ثيمات الحنة والمناسبات بأسلوب راقٍ ومميز.</p>
+            </div>
+            <div class="footer-info-block">
+                <div class="block-title">الموقع</div>
+                <div class="info-item"><i class="fa-solid fa-location-dot"></i><span>إربد - الأردن</span></div>
+            </div>
+            <div class="footer-info-block">
+                <div class="block-title">تواصل مباشر</div>
+                <a href="https://wa.me/962781353847" target="_blank" class="info-item"><i class="fa-brands fa-whatsapp"></i><span>واتساب</span></a>
+                <a href="https://instagram.com/hena__rose" target="_blank" class="info-item"><i class="fa-brands fa-instagram"></i><span>hena__rose@</span></a>
+            </div>
+        </div>
+        <div class="copyright">© HENA ROSE 2026. جميع الحقوق محفوظة.</div>
+    </footer>
+
+    <a href="https://wa.me/962781353847" target="_blank" class="whatsapp-float"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <div class="general-lightbox" id="generalLightbox">
+        <div class="lightbox-close-btn" onclick="closeLightbox()"><i class="fa-solid fa-xmark"></i></div>
+        <img id="lightboxImg" src="">
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // تفعيل الانيميشن مع مراعاة الهواتف المحمولة والأنظمة المختلفة بشكل خفيف
+        AOS.init({ duration: 900, once: true, disable: 'mobile' });
+
+        // مصفوفة البيانات الأساسية للباقات - أضيفي هنا المعرّفات والبيانات
+        const packagesData = [
+            { id: 1, title: " باقة الحنة الفخمة الكاملة", price: "75 دينار", tag: "حنة فاخرة", mainImg: "images/packages/henna1.jpg", shortDesc: "تنسيق متكامل وفخم لليلة الحناء يجمع بين التراث والأناقة العصرية الفاخرة." },
+            { id: 2, title: "باقة روز البسيطة", price: "25 دينار", tag: "ثيمات ناعمة", mainImg: "images/packages/rose1.jpg", shortDesc: "تصميم دائري رقيق ومميز بالورود الهادئة للمناسبات العائلية الدافئة." },
+            { id: 4, title: "ثيم البيج الراقي", price: "30 دينار", tag: "ألوان ملكية", mainImg: "images/packages/beige1.jpg", shortDesc: "تناغم ساحر وجاذبية مطلقة لعشاق الألوان الهادئة والأكريليك المضاء." },
+            { id: 5, title: "تأجير حقائب جهاز العروس", price: "10 دينار", tag: "جهاز العروس", mainImg: "images/packages/bride1.jpg", shortDesc: "تنسيق حقائب جهاز العروس خمس قطع تأجير ب10 د و وللطقمين عشر قطع ب18 مع ستاند هدية." },
+            { id: 6, title: "باقة توديع العزوبية", price: "15 دينار", tag: "الحفلات الخاصة", mainImg: "images/packages/bridal1.jpg", shortDesc: "ثيم مبهج وعصري مليء بالتفاصيل اللطيفة لمشاركة الصديقات أسعد اللحظات." },
+            { id: 7, title: "قسم الدعوات الإلكترونية", price: "دينار 2 فقط", tag: "تصاميم رقمية", mainImg: "images/packages/invitation1.jpg", shortDesc: "بطاقات وفيديوهات دعوة إلكترونية مصممة باحترافية لتناسب فخامة مناسبتكم." }
+        ];
+
+        // بناء كروت الباقات تلقائياً وضخها بالصفحة الرئيسية
+        const container = document.getElementById('packagesContainer');
+        packagesData.forEach(pkg => {
+            const card = document.createElement('div');
+            card.className = 'package-card';
+            card.setAttribute('data-aos', 'fade-up');
+            card.innerHTML = `
+                <div class="package-img-wrapper">
+                    <img src="${pkg.mainImg}" alt="${pkg.title}" onerror="this.src='images/logo.jpg'">
+                    <span class="package-badge">${pkg.tag}</span>
+                </div>
+                <div class="package-content">
+                    <div class="package-header">
+                        <h3>${pkg.title}</h3>
+                        <span class="package-price">${pkg.price}</span>
+                    </div>
+                    <p class="package-desc">${pkg.shortDesc}</p>
+                    <button onclick="redirectToPackage(${pkg.id})" class="btn btn-view-details">عرض تفاصيل الباقة الكاملة</button>
+                </div>
+            `;
+            container.appendChild(card);
+        });
+
+        // الانتقال الفوري لصفحة الباقة المستقلة مع تمرير معرّف ID الباقة المحددة
+        function redirectToPackage(id) {
+            window.location.href = `package-details.html?id=${id}`;
+        }
+
+        // التحكم في القائمة المتجاوبة للهواتف الذكية (نظام أبل وأندرويد)
+        function toggleMenu() {
+            document.getElementById('menuLinks').classList.toggle('mobile-active');
+        }
+
+        // تفعيل نافذة المعرض المكبر العامة لقطات حية
+        function openLightbox(src) {
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('generalLightbox').style.display = 'flex';
+        }
+        function closeLightbox() {
+            document.getElementById('generalLightbox').style.display = 'none';
+        }
+
+        // نظام تحريك سلايدر آراء العميلات تلقائياً
+        const slides = document.querySelectorAll('.testimonial-slide');
+        const dotsContainer = document.getElementById('sliderDots');
+        let currentSlide = 0;
+
+        slides.forEach((_, idx) => {
+            const dot = document.createElement('div');
+            dot.className = `dot ${idx === 0 ? 'active' : ''}`;
+            dot.addEventListener('click', () => goToSlide(idx));
+            dotsContainer.appendChild(dot);
+        });
+
+        const dots = document.querySelectorAll('.dot');
+        function goToSlide(idx) {
+            slides[currentSlide].classList.remove('active');
+            dots[currentSlide].classList.remove('active');
+            currentSlide = idx;
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+
+        setInterval(() => {
+            let nextSlide = currentSlide + 1;
+            if(nextSlide >= slides.length) nextSlide = 0;
+            goToSlide(nextSlide);
+        }, 5000);
+    </script>
+</body>
+</html>

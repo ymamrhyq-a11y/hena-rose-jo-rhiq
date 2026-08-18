@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HENA ROSE | تفاصيل الثيم الفاخر</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-burgundy: #5A0F18;
+            --bg-beige: #F8F2EB;
+            --gold: #D8A23B;
+            --white: #ffffff;
+            --text-dark: #222222;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            -webkit-tap-highlight-color: transparent; /* متوافق مع سلاسة اللمس في الآيفون */
+        }
+
+        body {
+            background-color: var(--bg-beige);
+            color: var(--text-dark);
+            padding: 40px 5%;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: var(--primary-burgundy);
+            font-weight: 700;
+            margin-bottom: 25px;
+            font-size: 15px;
+            transition: 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: var(--gold);
+            transform: translateX(3px);
+        }
+
+        /* تخطيط الصفحة المتجاوب المطور للابتوب والخلوي */
+        .details-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 40px;
+            background: var(--white);
+            padding: 35px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(90,15,24,0.03);
+        }
+
+        /* البوم معرض الصور المرن والذكي */
+        .gallery-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .main-img-box {
+            width: 100%;
+            background: #faf6f0;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(90,15,24,0.04);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px;
+            min-height: 280px;
+        }
+
+        .main-img-box img {
+            width: 100%;
+            height: auto;
+            max-height: 480px;
+            object-fit: contain; /* السر في إظهار الصورة كاملة التفاصيل بدون قص أو زوم */
+            border-radius: 12px;
+        }
+
+        /* شبكة الصور المصغرة بالأسفل - تقبل أي عدد من الصور */
+        .thumbnails-strip {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(75px, 1fr));
+            gap: 10px;
+        }
+
+        .thumb-box {
+            aspect-ratio: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 2px solid transparent;
+            background: #f3ece4;
+            transition: 0.2s ease;
+        }
+
+        .thumb-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .thumb-box.active {
+            border-color: var(--gold);
+            box-shadow: 0 2px 8px rgba(216,162,59,0.3);
+        }
+
+        /* معلومات ونصوص الثيم */
+        .info-container h1 {
+            font-family: 'Amiri', serif;
+            font-size: 34px;
+            color: var(--primary-burgundy);
+            margin-bottom: 8px;
+        }
+
+        .price-tag {
+            display: inline-block;
+            font-size: 22px;
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .block-heading {
+            font-size: 16.5px;
+            color: var(--primary-burgundy);
+            margin-bottom: 12px;
+            font-weight: 700;
+            border-bottom: 1px solid rgba(90,15,24,0.08);
+            padding-bottom: 6px;
+        }
+
+        .desc-p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+
+        .inc-list {
+            list-style: none;
+            margin-bottom: 35px;
+        }
+
+        .inc-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14.5px;
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .inc-list li i {
+            color: var(--gold);
+            font-size: 16px;
+        }
+
+        .action-area {
+            display: flex;
+        }
+
+        .order-btn {
+            padding: 14px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--gold);
+            color: #000;
+            box-shadow: 0 4px 15px rgba(216, 162, 59, 0.2);
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .order-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(216, 162, 59, 0.4);
+        }
+
+        /* التجاوب مع الهواتف الذكية */
+        @media (max-width: 992px) {
+            .details-grid {
+                grid-template-columns: 1fr;
+                padding: 20px;
+                gap: 25px;
+            }
+            body { padding: 25px 4%; }
+            .info-container h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-right"></i> العودة للرئيسية</a>
+
+        <div class="details-grid">
+            <div class="gallery-container">
+                <div class="main-img-box">
+                    <img id="bigDisplay" src="" alt="معاينة الباقة">
+                </div>
+                <div class="thumbnails-strip" id="thumbStrip"></div>
+            </div>
+
+            <div class="info-container">
+                <h1 id="titleDisplay">اسم الثيم الفاخر</h1>
+                <span class="price-tag" id="priceDisplay">00 دينار</span>
+                
+                <div class="block-heading">الوصف والتنسيق العصري</div>
+                <p class="desc-p" id="descDisplay">جاري تحميل الوصف والتفاصيل الميدانية...</p>
+
+                <div class="block-heading">ما تشتمل عليه هذه الباقة الحصرية</div>
+                <ul class="inc-list" id="featuresDisplay"></ul>
+
+                <div class="action-area">
+                    <a href="" id="whatsappBtn" target="_blank" class="order-btn"><i class="fa-brands fa-whatsapp"></i> احجز واستفسر عبر واتساب</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // مصفوفة البيانات الضخمة والشاملة: يمكنك إضافة أكثر من 5 صور (أي عدد) داخل مصفوفة images بكل سهولة!
+        const fullPackagesData = [
+            {
+                id: 1,
+                title: "باقة الحنة الفخمة الكاملة",
+                price: "75 دينار",
+                desc: "اجعلي ليلة الحناء ذكرى لا تُنسى مع باقة الحنة الفخمة الكاملة من حنا روز، المصممة بعناية لتمنحك أجواء تراثية راقية بلمسة عصرية، مع تنسيق متكامل يضفي على مناسبتك الفخامة والجمال في كل زاوية. سواء كانت حفلة عائلية أو استقبالًا كبيرًا، نوفر لكِ كل ما تحتاجينه ليكون المكان جاهزًا بالكامل دون أي عناء، مع اهتمام بأدق التفاصيل لتظهر الصور بأجمل شكل وتبقى الذكريات مميزة.",
+                images: [
+                    "images/packages/henna1.jpg",
+                    "images/packages/henna2.jpg",
+                    "images/packages/henna3.jpg",
+                    "images/packages/henna4.jpg",
+                    "images/packages/henna5.jpg",
+                    "images/packages/henna6.jpg",
+                    "images/packages/henna7.jpg",
+                    "images/packages/henna8.jpg",
+                    "images/packages/henna9.jpg",
+                    "images/packages/henna10.jpg",
+                    "images/packages/henna12.jpg",
+                    "images/packages/henna13.jpg",
+                    "images/packages/henna14.jpg",
+                    "images/packages/henna15.jpg",
+                    "images/packages/henna17.jpg",
+                    "images/packages/henna18.jpg",
+                    "images/packages/henna19.jpg",
+                    "images/packages/henna20.jpg",
+                    "images/packages/henna21.jpg",
+                    "images/packages/henna22.jpg",
+                    "images/packages/henna23.jpg",
+                    "images/packages/henna24.jpg",
+                    "images/packages/henna25.jpg",
+                    "images/packages/henna26.jpg",
+                    "images/packages/henna27.jpg",
+                    "images/packages/henna28.jpg",
+                    "images/packages/henna29.jpg",
+                    "images/packages/henna11.jpg"
+                ],
+                features: [
+                    "جلسة حناء متكاملة بتنسيق فاخر يشمل كوشة وكنبة العروس وخلفيات ومسكات ورد",
+                    "تنسيق أرضية وجلسة تراثية أنيقة تحتوي على مخدات أرضية مريحة ومتناسقة",
+                    "سدر الحناء الرئيسي مع لوحة ترحيبية وزينتها المميزة وجرة تراثية",
+                    "ديكورات وشموع تضفي أجواءً دافئة وفاخرة مع فخاريات وقطع تراثية مختارة",
+                    "خلفية تصوير أنيقة ومثالية للصور والفيديوهات مع تنسيقات ورد وقطع إكسسوارات متنوعة",
+                    "مميزات إضافية: خامات نظيفة وعالية الجودة، تصميم متكامل يوفر عليكِ عناء الشراء والتجهيز بنفسك",
+                    "خدمة شاملة: التوصيل والتركيب الاحترافي وفك وتجميع الديكور (الرسوم تُحسب حسب المنطقة داخل الأردن)"
+                ]
+            },
+            {
+                id: 2,
+                title: "باقة روز البسيطة",
+                price: "25 دينار",
+                desc: "إذا كنتِ تبحثين عن ديكور حناء أنيق بلمسة تراثية مميزة دون الحاجة إلى كوشة أو كنبة للعروس، فإن باقة روز البسيطة هي الخيار المثالي. صُممت هذه الباقة لتمنح مناسبتك أجواء دافئة وجميلة مع تنسيق متكامل يبرز جمال المكان ويمنح صورك لمسة راقية. تتميز الباقة بديكور متناسق يجمع بين الطابع التراثي والأناقة العصرية، وهي مناسبة للمنازل، والاستراحات، والقاعات الصغيرة والمتوسطة. ملاحظة: يمكن تأجير القطع على حدى، كل ثلاث قطع بـ 5 دنانير.",
+                images: [
+                    "images/packages/rose1.jpg",
+                    "images/packages/rose2.jpg",
+                    "images/packages/rose3.jpg",
+                    "images/packages/rose4.jpg",
+                    "images/packages/rose5.jpg",
+                    "images/packages/rose6.jpg",
+                    "images/packages/rose7.jpg",
+                    "images/packages/rose8.jpg",
+                    "images/packages/rose9.jpg",
+                    "images/packages/rose11.jpg",
+                    "images/packages/rose12.jpg",
+                    "images/packages/rose13.jpg",
+                    "images/packages/rose14.jpg",
+                    "images/packages/rose15.jpg",
+                    "images/packages/rose16.jpg",
+                    "images/packages/rose17.jpg",
+                    "images/packages/rose18.jpg",
+                    "images/packages/rose19.jpg",
+                    "images/packages/rose20.jpg",
+                    "images/packages/rose22.jpg",
+                    "images/packages/rose23.jpg",
+                    "images/packages/rose24.jpg",
+                    "images/packages/rose25.jpg",
+                    "images/packages/rose26.jpg",
+                    "images/packages/rose27.jpg",
+                    "images/packages/rose28.jpg",
+                    "images/packages/rose29.jpg",
+                    "images/packages/rose30.jpg",
+                    "images/packages/rose21.jpg"
+               ],
+  features: [
+    "✨ سدر الحناء الرئيسي",
+    "🪞 لوحة أستقبال مع زينتها وجرة",
+    "🧺 سلال تراثية متنوعة",
+    "🏺 فخاريات وإكسسوارات تراثية",
+    "🕯️ شموع ولمسات ديكور أنيقة",
+    "🌺 تنسيق ورد وزينة متناسقة",
+    "🛋️ مخدات أرضية مرتبة وجاهزة للجلسة",
+    "✔️ تصميم تراثي أنيق وترتيب احترافي يناسب حفلات الحناء المنزلية والقاعات",
+    "✅ تشمل الباقة خدمة التوصيل والتركيب وفك وتجميع الديكور (رسوم التوصيل حسب المنطقة)"
+  ]
+            },
+            {
+                id: 4,
+                title: "ثيم البيج الراقي",
+                price: "30 دينار",
+                desc: "تناغم ساحر وجاذبية مطلقة لعشاق الألوان الهادئة والأكريليك المضاء. صمم هذا الثيم ليعطي شعوراً بالاتساع والملكية المطلقة داخل القاعات أو المنازل.",
+                images: [
+                    "images/packages/beige1.jpg",
+                    "images/packages/beige2.jpg",
+                    "images/packages/beige4.jpg",
+                    "images/packages/beige5.jpg",
+                    "images/packages/beige6.jpg",
+                    "images/packages/beige3.jpg"
+                ],
+                features: ["ستائر وأقمشة بيج ملكية منتقاة بعناية", "إضاءات جانبية دافئة مدمجة مع الأكريليك", "اكسسوارات طاولات ومزهريات بلون غولد روز فخم", "تنسيق هندسي خلفي يعطي عمقاً مميزاً للصور"]
+            },
+            {
+                id: 5,
+                title: "ترتيب جهاز العروس", price: "10 دينار",
+                desc: "تنسيق حقائب جهاز العروس خمس قطع تأجير ب10 د و وللطقمين عشر قطع ب18 مع ستاند هدية.",
+                images: [
+                    "images/packages/bride1.jpg",
+                    "images/packages/bride2.jpg",
+                    "images/packages/bride3.jpg",
+                    "images/packages/bride4.jpg",
+                    "images/packages/bride5.jpg",
+                    "images/packages/bride6.jpg",
+                    "images/packages/bride8.jpg",
+                    "images/packages/bride9.jpg",
+                    "images/packages/bride10.jpg",
+                    "images/packages/bride11.jpg",
+                    "images/packages/bride12.jpg",
+                    "images/packages/bride14.jpg",
+                    "images/packages/bride15.jpg",
+                    "images/packages/bride16.jpg",
+                    "images/packages/bride17.jpg",
+                    "images/packages/bride13.jpg"
+                ],
+                features: ["حقائب رئيسية كبيرة و صغيرة مزينة بالشيفون الأبيض و الورد", "ستناد لأحذية و أغراض و حقائب العروس مناسبة لزاوية تصوير مثالية", "ستاند لمسكة العروس مزينة بالشيفون و الورد الراقي", "شيفون لتغليف أغراض العروس وجهازها"]
+            },
+            {
+                id: 6,
+                title: "باقة توديع العزوبية",
+                price: "15 دينار",
+                desc: "اجعلي ليلة توديع العزوبية أكثر تميزًا مع باقة توديع العزوبية من حنا روز، المصممة لتخلق أجواء احتفالية أنيقة ومليئة بالذكريات الجميلة. تم تجهيز الباقة بعناية لتوفر كل ما تحتاجينه لجلسة تصوير مميزة واحتفال راقٍ يجمع العروس وصديقاتها في أجواء لا تُنسى. سواء كان الاحتفال في المنزل أو في استراحة أو قاعة، نقوم بتنسيق جميع التفاصيل لتكون المناسبة جاهزة بأجمل صورة.",
+                images: [
+                    "images/packages/bridal1.jpg",
+                    "images/packages/bridal2.jpg",
+                    "images/packages/bridal3.jpg",
+                    "images/packages/bridal4.jpg",
+                    "images/packages/bridal5.jpg",
+                    "images/packages/bridal6.jpg",
+                    "images/packages/bridal7.jpg",
+                    "images/packages/bridal8.jpg",
+                    "images/packages/bridal9.jpg",
+                    "images/packages/bridal10.jpg",
+                    "images/packages/bridal11.jpg",
+                    "images/packages/bridal12.jpg",
+                    "images/packages/bridal13.jpg",
+                    "images/packages/bridal14.jpg",
+                    "images/packages/bridal15.jpg",
+                    "images/packages/bridal16.jpg",
+                    "images/packages/bridal17.jpg",
+                    "images/packages/bridal18.jpg",
+                    "images/packages/bridal19.jpg",
+                    "images/packages/bridal20.jpg",
+                    "images/packages/bridal21.jpg",
+                    "images/packages/bridal22.jpg",
+                    "images/packages/bridal23.jpg",
+                    "images/packages/bridal24.jpg",
+                    "images/packages/bridal25.jpg",
+                    "images/packages/bridal26.jpg",
+                    "images/packages/bridal27.jpg",
+                    "images/packages/bridal14.jpg"
+                ],
+    features: [
+        "👰 تشمل تاج، طرحة، ومسكة ورد خاصة بالعروس",
+        "🎀 أوشحة فاخرة للعروس وصديقاتها مع بطاقات مخصصة (عدد 10)",
+        "🛋️ تنسيق ركن الجلسة مع 10 مخدات أرضية مريحة وشرشف طاولة برنر متناسق",
+        "🌺 لمسات ديكور مميزة وتنسيق ورد بيبيونا مع 10 صحون تقديم فخمة",
+        "🕯️ تضم 10 توزيعات شمع فاخرة على شكل ورد لإضافة أجواء دافئة",
+        "🖼️ ستاند أنيق مع لوحة ترحيبية مخصصة ومصممة لاستقبال ضيوفكم",
+        "🚚 شاملة خدمة التوصيل، التركيب، والترتيب الكامل والفك (الرسوم حسب المنطقة بالأردن)"
+    ]
+            },
+            {
+                id: 7,
+                title: "قسم الدعوات الإلكترونية",
+                price: "2 دينار",
+                desc: "بطاقات وفيديوهات دعوة إلكترونية مصممة باحترافية رقمية لتناسب فخامة مناسبتكم وتوفر عناء الطباعة الورقية التقليدية.",
+                images: [
+                    "images/packages/invitation1.jpg",
+                     "images/packages/1.png",
+                    "images/packages/2.png",
+                    "images/packages/3.png",
+                    "images/packages/4.png",
+                    "images/packages/5.png",
+                    "images/packages/6.png",
+                    "images/packages/7.png",
+                    "images/packages/8.png",
+                    "images/packages/9.png",
+                    "images/packages/10.png"
+                ],
+                features: ["تصميم فيديو مخصص بجودة عالية وموسيقى راقية", "بطاقات ثابتة قابلة للإرسال الفوري عبر الواتساب", "تعديل غير محدود على الأسماء والتواريخ والعناوين", "تضمين خريطة موقع الحفل ذكياً داخل الدعوة"]
+            }
+        ];
+
+        // قراءة الـ ID المار في الرابط تلقائياً
+        const params = new URLSearchParams(window.location.search);
+        const currentId = parseInt(params.get('id')) || 1;
+
+        // جلب بيانات الباقة الصحيحة
+        const targetPkg = fullPackagesData.find(p => p.id === currentId) || fullPackagesData[0];
+
+        // تعبئة النصوص في الصفحة
+        document.getElementById('titleDisplay').innerText = targetPkg.title;
+        document.getElementById('priceDisplay').innerText = targetPkg.price;
+        document.getElementById('descDisplay').innerText = targetPkg.desc;
+        document.getElementById('whatsappBtn').href = `https://wa.me/962781353847?text=مرحبا متجر حنا روز، أود الحجز والاستفسار بخصوص: ${targetPkg.title}`;
+
+        // تعبئة المميزات والقطع
+        const listUl = document.getElementById('featuresDisplay');
+        targetPkg.features.forEach(feat => {
+            listUl.innerHTML += `<li><i class="fa-solid fa-circle-check"></i> <span>${feat}</span></li>`;
+        });
+
+        // تشغيل البوم ومعرض الصور الذكي
+        const bigDisplay = document.getElementById('bigDisplay');
+        const thumbStrip = document.getElementById('thumbStrip');
+
+        // عرض الصورة الأولى كصورة رئيسية افتراضية
+        bigDisplay.src = targetPkg.images[0];
+
+        // توليد الصور المصغرة بالأسفل ديناميكياً
+        targetPkg.images.forEach((imgSrc, index) => {
+            const box = document.createElement('div');
+            box.className = `thumb-box ${index === 0 ? 'active' : ''}`;
+            box.innerHTML = `<img src="${imgSrc}" alt="مصغرة" onerror="this.src='images/logo.jpg'">`;
+            
+            // عند الضغط على الصورة المصغرة في الهاتف أو الكمبيوتر تتبدل بسلاسة
+            box.addEventListener('click', () => {
+                document.querySelectorAll('.thumb-box').forEach(b => b.classList.remove('active'));
+                box.classList.add('active');
+                bigDisplay.src = imgSrc;
+            });
+            
+            thumbStrip.appendChild(box);
+        });
+    </script>
+</body>
+</html>
